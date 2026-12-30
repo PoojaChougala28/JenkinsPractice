@@ -17,7 +17,7 @@ pipeline {
 
         stage('Execute Tests') {
             steps {
-                bat 'npx playwright test tests/demo1.spec.js'
+                bat 'npx playwright test'
             }
         }
     }
