@@ -1,4 +1,6 @@
 const{test,expect}=require('@playwright/test');
 test("Demo",async({page})=>{
-    await page.goto("https://playwright.dev");
+    await page.goto("https://testautomationpractice.blogspot.com/p/playwrightpractice.html");
+    await page.getByLabel("Username:");
+    
 })
